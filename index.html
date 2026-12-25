@@ -4,80 +4,124 @@
 <title data-en="SonTa — Campus Swap &amp; Peer Help" data-zh="SonTa 松塔 — 校园互助分享">SonTa — Campus Swap &amp; Peer Help</title>
 <meta name="description" data-en="SonTa — campus swap and peer help for university students." data-zh="SonTa 松塔——面向大学生的校园互助分享社区。" content="SonTa — campus swap and peer help for university students.">
 <style>
-:root{--ink:#1d1d1f;--muted:#6e6e73;--blue:#0B6FE0;--sky:#5CA5F0;--gold:#c9a24b;--pine:#2e7d5b;--line:#d2d2d7;--wash:#f5f5f7;--draft:#fff8e6;--draft-line:#e8c877}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+:root{--ink:#1d1d1f;--muted:#6e6e73;--faint:#86868b;--gold:#C6A15B;--green:#3A7D5E;--line:#d2d2d7;--wash:#f5f5f7;--paper:#fbfbfd;--draft:#fff8e6;--draft-line:#e8c877}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 [data-lang="zh"]{display:none}body.zh [data-lang="zh"]{display:revert}body.zh [data-lang="en"]{display:none}
-header{position:sticky;top:0;z-index:10;background:rgba(251,251,253,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
-.nav{max-width:1024px;margin:0 auto;padding:0 22px;min-height:52px;display:flex;align-items:center;gap:28px}
-.logo{display:inline-flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;letter-spacing:-.02em;white-space:nowrap}
-.mark{width:22px;height:26px;border-radius:11px 11px 5px 5px;background:linear-gradient(180deg,var(--sky),var(--blue) 58%,var(--pine));position:relative;flex:none}
-.mark:after{content:"";position:absolute;left:50%;top:3px;bottom:3px;width:1.5px;background:rgba(255,255,255,.85);transform:translateX(-50%)}
-nav{display:flex;align-items:center;gap:26px;margin-left:auto}nav a{color:rgba(29,29,31,.82);text-decoration:none;font-size:13px;min-height:44px;display:inline-flex;align-items:center}nav a:hover{color:#000}
-.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:rgba(255,255,255,.7)}
-.lang button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:999px;cursor:pointer;min-height:32px}
-.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
-main{max-width:980px;margin:0 auto;padding:0 22px}
-.draft{margin:22px auto 0;max-width:760px;background:var(--draft);border:1px solid var(--draft-line);border-radius:14px;padding:13px 18px;font-size:13.5px;text-align:center}
-.ph{background:#ffe9e9;border-radius:4px;padding:0 4px;font-weight:600;white-space:nowrap}
-.hero{text-align:center;padding:96px 0 72px}.eyebrow{color:var(--blue);font-weight:600;font-size:15px;letter-spacing:.02em}
-h1{font-size:56px;line-height:1.08;letter-spacing:-.025em;font-weight:700;margin:14px auto 18px;max-width:820px}
-.sub{color:var(--muted);font-size:21px;line-height:1.45;max-width:720px;margin:0 auto 34px}
-.btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 26px;border-radius:999px;font-size:16px;font-weight:500}
-.btn.disabled{background:#e8e8ed;color:#86868b}
-.accent{width:54px;height:3px;border-radius:2px;margin:44px auto 0;background:linear-gradient(90deg,var(--gold),var(--pine))}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:18px 0 84px}
-.card{background:var(--wash);border-radius:20px;padding:34px 30px}.card .glyph{font-size:30px;line-height:1;margin-bottom:18px}
-.card h3{font-size:22px;letter-spacing:-.01em;margin:0 0 10px}.card p{color:var(--muted);margin:0;font-size:15.5px}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:72px 0 96px;border-top:1px solid #e8e8ed}
-.split h2,.legal h2{font-size:30px;letter-spacing:-.02em;margin:0 0 16px}.split p{color:var(--muted);font-size:17px;margin:0}
-.steps{margin:0;padding:0;list-style:none}.steps li{padding:14px 0;border-bottom:1px solid #e8e8ed;color:var(--muted);font-size:16px}.steps b{color:var(--ink);font-weight:600}
-.page{max-width:760px;margin:0 auto;padding:72px 0 96px}.page h1{font-size:44px;margin-left:0}
-.lede{color:var(--muted);font-size:19px}.mail{color:var(--blue);text-decoration:none;font-weight:600}
-.faq{margin-top:48px}.faq h3{font-size:19px;margin:34px 0 6px}.faq p{color:var(--muted);margin:0;font-size:16px}
-.legal{max-width:760px;margin:0 auto;padding:64px 0 96px}.legal h1{font-size:42px;margin-left:0}
-.legal h2{font-size:23px;margin:44px 0 12px}.legal h3{font-size:18px;margin:28px 0 8px}
-.legal p,.legal li{color:#3a3a3c;font-size:16px}.legal ul{padding-left:22px}.legal li{margin:7px 0}
+header{position:sticky;top:0;z-index:20;background:rgba(251,251,253,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.07)}
+.nav{max-width:1060px;margin:0 auto;padding:0 22px;min-height:54px;display:flex;align-items:center;gap:30px}
+.logo{display:inline-flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;letter-spacing:-.02em;white-space:nowrap;min-height:44px}
+.logo svg{width:30px;height:30px;flex:none}
+nav{display:flex;align-items:center;gap:27px;margin-left:auto}nav a{color:rgba(29,29,31,.8);text-decoration:none;font-size:13px;min-height:44px;display:inline-flex;align-items:center}nav a:hover{color:#000}
+.lang{display:inline-flex;align-items:center;gap:2px;color:var(--line);font-size:13px}
+.lang button{border:0;background:transparent;color:var(--faint);font:inherit;font-size:13px;font-weight:400;padding:0 5px;cursor:pointer;min-height:44px;min-width:32px}
+.lang button:hover{color:var(--ink)}.lang button[aria-pressed="true"]{color:var(--ink);font-weight:700}
+main{display:block}.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.draft{margin:22px auto 0;max-width:780px;background:var(--draft);border:1px solid var(--draft-line);border-radius:14px;padding:13px 18px;font-size:13.5px;text-align:center;color:#5c4a12}
+.ph{background:#ffe9e9;border-radius:4px;padding:0 4px;font-weight:600;white-space:nowrap;color:#7a1f1f}
+.eyebrow{color:var(--green);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0}
+body.zh .eyebrow{letter-spacing:.08em;text-transform:none}
+h1,h2,h3{font-weight:650;letter-spacing:-.02em}
+.hero{text-align:center;padding:88px 0 96px;background:var(--paper)}
+.motif{width:172px;height:172px;margin:0 auto 30px;display:block}
+.hero h1{font-size:64px;line-height:1.08;margin:16px auto 20px;max-width:840px}
+.sub{color:var(--muted);font-size:21px;line-height:1.5;max-width:730px;margin:0 auto 36px}
+.actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 27px;border-radius:999px;font-size:16px;font-weight:500;text-decoration:none}
+.btn.primary{background:var(--ink);color:#fff}.btn.secondary{border:1px solid var(--ink);color:var(--ink);background:transparent}
+.btn.secondary:hover{background:var(--wash)}.btn.disabled{background:#e8e8ed;color:#86868b;cursor:not-allowed}
+.section{padding:92px 0}.section.grey{background:var(--wash)}.section.dark{background:var(--ink);color:#f5f5f7}
+.section-head{text-align:center;max-width:760px;margin:0 auto 52px}
+.section-head h2{font-size:42px;line-height:1.1;margin:12px 0 14px}
+.section-head p{color:var(--muted);font-size:18px;margin:0}.dark .section-head p{color:#a1a1a6}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid rgba(0,0,0,.05);border-radius:22px;padding:36px 32px;transition:transform .25s ease,box-shadow .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 42px rgba(0,0,0,.09)}
+.iconbox{width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+.iconbox svg{width:29px;height:29px}.iconbox.gold{background:#f7ecd4;color:#9a7a35}.iconbox.green{background:#e2efe7;color:var(--green)}.iconbox.grey{background:#ececf0;color:#515154}
+.card h3{font-size:23px;line-height:1.15;margin:0 0 11px}.card p{color:var(--muted);margin:0;font-size:16px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;list-style:none;margin:0;padding:0}
+.step{background:#fff;border-radius:22px;padding:34px 30px}
+.num{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:17px;margin-bottom:22px}
+.step h3{font-size:21px;line-height:1.2;margin:0 0 10px}.step p{color:var(--muted);margin:0;font-size:15.5px}
+.phil{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.phil-card{background:#2a2a2c;border:1px solid rgba(255,255,255,.08);border-radius:22px;padding:36px 32px}
+.phil-card svg{width:44px;height:44px;margin-bottom:22px}
+.phil-card h3{font-size:23px;line-height:1.15;margin:0 0 11px;color:#fff}.phil-card p{color:#a1a1a6;margin:0;font-size:16px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 26px;text-align:center}
+.trust-item svg{width:34px;height:34px;color:var(--green);margin-bottom:16px}
+.trust-item:nth-child(odd) svg{color:#9a7a35}
+.trust-item h3{font-size:19px;line-height:1.2;margin:0 0 9px}.trust-item p{color:var(--muted);margin:0;font-size:14.5px}
+.page{max-width:760px;margin:0 auto;padding:80px 22px 96px}.page h1{font-size:48px;line-height:1.1;margin:14px 0 18px}
+.lede{color:var(--muted);font-size:19px}.mail{color:var(--green);text-decoration:none;font-weight:600}
+.faq{margin-top:52px}.faq h3{font-size:20px;margin:38px 0 7px}.faq p{color:var(--muted);margin:0;font-size:16.5px}
+.legal{max-width:740px;margin:0 auto;padding:76px 22px 96px}.legal h1{font-size:46px;line-height:1.1;margin:0 0 22px}
+.legal h2{font-size:25px;line-height:1.2;margin:52px 0 14px}.legal h3{font-size:19px;margin:32px 0 9px}
+.legal p,.legal li{color:#3a3a3c;font-size:16.5px}.legal ul{padding-left:23px}.legal li{margin:8px 0}
 .meta{color:var(--muted);font-size:14.5px}.note{background:var(--wash);border-radius:14px;padding:16px 20px;color:var(--muted);font-size:14.5px}
-footer{border-top:1px solid #e8e8ed;background:var(--wash);color:var(--muted);font-size:13px}
-.foot{max-width:1024px;margin:0 auto;padding:30px 22px 40px;text-align:center}
-:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
-@media(max-width:760px){.nav{gap:14px;padding:0 16px}nav{gap:15px}nav a{font-size:12.5px}.logo span.word{display:none}
-h1{font-size:38px}.sub{font-size:18px}.hero{padding:64px 0 52px}.cards{grid-template-columns:1fr;margin-bottom:56px}
-.split{grid-template-columns:1fr;gap:36px;padding:52px 0 64px}.page,.legal{padding:48px 0 64px}.page h1,.legal h1{font-size:34px}}
-@media(max-width:430px){nav a.hide-s{display:none}.lang button{padding:5px 10px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+footer{border-top:1px solid #e8e8ed;background:var(--wash);color:var(--muted);font-size:13.5px}
+.foot{max-width:1060px;margin:0 auto;padding:56px 22px 34px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.3fr;gap:42px;padding-bottom:38px}
+.foot-brand{display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:600;font-size:18px;margin-bottom:13px}
+.foot-brand svg{width:29px;height:29px}.foot p{margin:0;max-width:330px}
+.foot h4{color:var(--ink);font-size:13px;font-weight:600;margin:2px 0 13px;letter-spacing:.02em}
+.foot ul{list-style:none;margin:0;padding:0}.foot li{margin:8px 0}
+.foot a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;min-height:32px}.foot a:hover{color:var(--ink);text-decoration:underline}
+.legal-line{border-top:1px solid var(--line);padding-top:22px;display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap}
+:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+@media(max-width:860px){.cards,.steps,.phil{grid-template-columns:1fr}.trust{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr 1fr}.hero h1{font-size:48px}.section-head h2{font-size:36px}}
+@media(max-width:640px){.nav{gap:13px;padding:0 16px}nav{gap:14px}nav a{font-size:12.5px}.logo span.word{display:none}
+.hero{padding:64px 0 72px}.motif{width:138px;height:138px}.hero h1{font-size:39px}.sub{font-size:18px}.section{padding:68px 0}
+.page,.legal{padding:52px 22px 72px}.page h1,.legal h1{font-size:35px}.trust{grid-template-columns:1fr;gap:38px}.foot-grid{grid-template-columns:1fr;gap:30px}}
+@media(max-width:430px){nav a.hide-s{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.card:hover{transform:none}}
 </style></head><body>
-<header><div class="nav"><a class="logo" href="index.html"><span class="mark" aria-hidden="true"></span><span class="word">SonTa</span></a>
+<header><div class="nav"><a class="logo" href="index.html"><svg class="" viewBox="0 0 48 48" role="img" aria-label="SonTa crescent and seed" xmlns="http://www.w3.org/2000/svg"><path d="M31.5 5.5A19 19 0 1 0 42.5 34 22.5 22.5 0 0 1 31.5 5.5Z" fill="#C6A15B"/><ellipse cx="25" cy="31" rx="5.2" ry="7" fill="#3A7D5E"/><path d="M25 25c0-5 2.8-8.4 7.5-9.6-.4 5-2.9 8.2-7.5 9.6Zm0 0c-.2-4.4-2.5-7.3-6.6-8.4.4 4.4 2.6 7.2 6.6 8.4Z" fill="#3A7D5E"/></svg><span class="word">SonTa</span></a>
 <nav aria-label="Primary">
 <a href="index.html"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
 <a class="hide-s" href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私</span></a>
 <a class="hide-s" href="terms.html"><span data-lang="en">Terms</span><span data-lang="zh">条款</span></a>
 <a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">支持</span></a>
-<span class="lang" role="group" aria-label="Language / 语言"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="zh" aria-pressed="false">中</button></span>
+<span class="lang" role="group" aria-label="Language / 语言"><button type="button" data-set="en" aria-pressed="true">EN</button><span aria-hidden="true">/</span><button type="button" data-set="zh" aria-pressed="false">中</button></span>
 </nav></div></header>
-<main><div class="draft" role="note"><span data-lang="en"><strong>DRAFT — not for publication.</strong> Two items remain pending: operator legal name and effective date. Placeholders must be finalized and this banner removed before launch.</span><span data-lang="zh"><strong>草稿——暂勿发布。</strong>仍有两项待定：运营主体法定名与生效日。占位清零并删除本提示后方可正式上线。</span></div>
-<section class="hero">
+<main><div class="wrap"><div class="draft" role="note"><span data-lang="en"><strong>DRAFT — not for publication.</strong> Two items remain pending: operator legal name and effective date. Placeholders must be finalized and this banner removed before launch.</span><span data-lang="zh"><strong>草稿——暂勿发布。</strong>仍有两项待定：运营主体法定名与生效日。占位清零并删除本提示后方可正式上线。</span></div></div>
+<section class="hero"><div class="wrap"><svg class="motif" viewBox="0 0 220 220" role="img" aria-label="Golden crescent holding a green sprouting seed" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="glow" cx="50%" cy="46%" r="55%"><stop offset="0%" stop-color="#C6A15B" stop-opacity=".28"/><stop offset="55%" stop-color="#3A7D5E" stop-opacity=".13"/><stop offset="100%" stop-color="#fbfbfd" stop-opacity="0"/></radialGradient></defs><circle cx="110" cy="110" r="106" fill="url(#glow)"/><path d="M142 28A82 82 0 1 0 190 152 97 97 0 0 1 142 28Z" fill="#C6A15B"/><ellipse cx="112" cy="140" rx="23" ry="31" fill="#3A7D5E"/><path d="M112 112c0-22 12-37 34-43-2 22-13 36-34 43Zm0 0c-1-19-11-32-30-37 2 19 12 31 30 37Z" fill="#3A7D5E"/><path d="M112 112v34" stroke="#fbfbfd" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg>
 <p class="eyebrow"><span data-lang="en">SonTa · Campus swap &amp; peer help</span><span data-lang="zh">SonTa 松塔 · 校园互助分享</span></p>
 <h1><span data-lang="en">Your campus, sharing<br>what it already has.</span><span data-lang="zh">让校园里已有的，<br>流动起来。</span></h1>
 <p class="sub"><span data-lang="en">Browse public UT Austin posts free. Verify your same-school .edu email to post, message, sign up and help — classmates only, zero fees, public campus handoffs.</span><span data-lang="zh">游客可免费浏览 UT Austin 公开帖子。验证同校 .edu 邮箱后即可发布、私信、报名与帮忙——只与同校同学互动，零手续费，公共场所交接。</span></p>
-<p><span class="btn disabled"><span data-lang="en">Coming soon to the App Store</span><span data-lang="zh">即将登陆 App Store</span></span></p>
-<div class="accent" aria-hidden="true"></div></section>
-<section class="cards">
-<div class="card"><div class="glyph" aria-hidden="true">🎒</div><h3><span data-lang="en">Items</span><span data-lang="zh">物品</span></h3><p><span data-lang="en">Textbooks, dorm gear and everyday essentials — lend, gift, sell or exchange with classmates.</span><span data-lang="zh">教材、宿舍用品与日常好物——与同校同学出借、赠送、售卖或交换。</span></p></div>
-<div class="card"><div class="glyph" aria-hidden="true">✨</div><h3><span data-lang="en">Skills</span><span data-lang="zh">技能</span></h3><p><span data-lang="en">Tutoring, language practice, moving help and more, offered by students on your own campus.</span><span data-lang="zh">辅导、语言陪练、搬运帮忙等，由本校同学提供。</span></p></div>
-<div class="card"><div class="glyph" aria-hidden="true">🌲</div><h3><span data-lang="en">Plaza</span><span data-lang="zh">广场</span></h3><p><span data-lang="en">Post a Request and choose a classmate who raises a hand, or join Invites — study sessions, sports and campus meetups.</span><span data-lang="zh">发布求助、从举手的同学中选一位帮忙；或加入邀约——自习、运动与校园活动。</span></p></div>
-</section>
-<section class="split">
-<div><h2><span data-lang="en">How it works</span><span data-lang="zh">如何使用</span></h2>
+<div class="actions"><span class="btn disabled" aria-disabled="true"><span data-lang="en">Coming soon to the App Store</span><span data-lang="zh">即将登陆 App Store</span></span><a class="btn secondary" href="support.html"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a></div></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="cards">
+<div class="card"><div class="iconbox gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h16l-1.2 11a2 2 0 0 1-2 1.8H7.2a2 2 0 0 1-2-1.8L4 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg></div><h3><span data-lang="en">Items</span><span data-lang="zh">物品</span></h3><p><span data-lang="en">Textbooks, dorm gear and everyday essentials — lend, gift, sell or exchange with classmates.</span><span data-lang="zh">教材、宿舍用品与日常好物——与同校同学出借、赠送、售卖或交换。</span></p></div>
+<div class="card"><div class="iconbox green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8L19 15Z"/></svg></div><h3><span data-lang="en">Skills</span><span data-lang="zh">技能</span></h3><p><span data-lang="en">Tutoring, language practice, moving help and more, offered by students on your own campus.</span><span data-lang="zh">辅导、语言陪练、搬运帮忙等，由本校同学提供。</span></p></div>
+<div class="card"><div class="iconbox grey"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.7-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 15.2c2.2.3 3.7 1.9 4.1 4.8"/></svg></div><h3><span data-lang="en">Plaza</span><span data-lang="zh">广场</span></h3><p><span data-lang="en">Post a Request and choose a classmate who raises a hand, or join Invites — study sessions, sports and campus meetups.</span><span data-lang="zh">发布求助、从举手的同学中选一位帮忙；或加入邀约——自习、运动与校园活动。</span></p></div>
+</div></div></section>
+<section class="section grey"><div class="wrap">
+<div class="section-head"><p class="eyebrow"><span data-lang="en">How it works</span><span data-lang="zh">如何使用</span></p><h2><span data-lang="en">Three steps, classmates only.</span><span data-lang="zh">三步，只与同校同学。</span></h2></div>
 <ol class="steps">
-<li><b>1.</b> <span data-lang="en">Browse public posts from our launch campus, UT Austin.</span><span data-lang="zh">浏览首发校 UT Austin 的公开帖子。</span></li>
-<li><b>2.</b> <span data-lang="en">Verify your .edu email — domain only. No student ID, major or grade.</span><span data-lang="zh">验证 .edu 邮箱——仅看域名，不要求学号、专业或年级。</span></li>
-<li><b>3.</b> <span data-lang="en">Meet in public, inspect in person, review optionally. Prices are reference-only, settled offline; we charge no fees, hold no funds, and collect no location.</span><span data-lang="zh">公共场所见面、当面验货、自愿互评。价格仅供参考、线下结算；不收费、不托管资金、不收集定位。</span></li>
-</ol></div>
-<div><h2><span data-lang="en">Our philosophy</span><span data-lang="zh">品牌理念</span></h2>
-<p><span data-lang="en">A pinecone holds many seeds; a campus holds many small kindnesses. SonTa helps each seed find the classmate who needs it — warm, equal, and free of transaction pressure.</span><span data-lang="zh">一颗松塔藏着许多种子，一座校园藏着许多小小的善意。SonTa 让每颗种子找到需要它的同学——温暖、平等、无交易压迫感。</span></p></div>
-</section></main>
-<footer><div class="foot">© 2026 <span class="ph">[待定版:OPERATOR_LEGAL_NAME]</span> · <span data-lang="en">SonTa is an independent service and is not affiliated with or endorsed by any university.</span><span data-lang="zh">SonTa 为独立服务，与任何大学无隶属或背书关系。</span><br><strong><span data-lang="en">DRAFT — not for publication</span><span data-lang="zh">草稿备料版 — 暂勿发布</span></strong></div></footer>
+<li class="step"><div class="num">1</div><h3><span data-lang="en">Browse</span><span data-lang="zh">浏览</span></h3><p><span data-lang="en">Browse public posts from our launch campus, UT Austin.</span><span data-lang="zh">浏览首发校 UT Austin 的公开帖子。</span></p></li>
+<li class="step"><div class="num">2</div><h3><span data-lang="en">Verify</span><span data-lang="zh">验证</span></h3><p><span data-lang="en">Verify your .edu email — domain only. No student ID, major or grade.</span><span data-lang="zh">验证 .edu 邮箱——仅看域名，不要求学号、专业或年级。</span></p></li>
+<li class="step"><div class="num">3</div><h3><span data-lang="en">Meet in public</span><span data-lang="zh">公共场所见面</span></h3><p><span data-lang="en">Meet in public, inspect in person, review optionally. Prices are reference-only, settled offline; we charge no fees, hold no funds, and collect no location.</span><span data-lang="zh">公共场所见面、当面验货、自愿互评。价格仅供参考、线下结算；不收费、不托管资金、不收集定位。</span></p></li>
+</ol></div></section>
+<section class="section dark"><div class="wrap">
+<div class="section-head"><p class="eyebrow"><span data-lang="en">Our philosophy</span><span data-lang="zh">品牌理念</span></p><h2><span data-lang="en">Every seed finds its classmate.</span><span data-lang="zh">让每颗种子找到同学。</span></h2><p><span data-lang="en">A pinecone holds many seeds; a campus holds many small kindnesses.</span><span data-lang="zh">一颗松塔藏着许多种子，一座校园藏着许多小小的善意。</span></p></div>
+<div class="phil">
+<div class="phil-card"><svg class="" viewBox="0 0 48 48" role="img" aria-label="SonTa crescent and seed" xmlns="http://www.w3.org/2000/svg"><path d="M31.5 5.5A19 19 0 1 0 42.5 34 22.5 22.5 0 0 1 31.5 5.5Z" fill="#C6A15B"/><ellipse cx="25" cy="31" rx="5.2" ry="7" fill="#3A7D5E"/><path d="M25 25c0-5 2.8-8.4 7.5-9.6-.4 5-2.9 8.2-7.5 9.6Zm0 0c-.2-4.4-2.5-7.3-6.6-8.4.4 4.4 2.6 7.2 6.6 8.4Z" fill="#3A7D5E"/></svg><h3><span data-lang="en">Warm</span><span data-lang="zh">温暖</span></h3><p><span data-lang="en">SonTa helps each seed find the classmate who needs it.</span><span data-lang="zh">SonTa 让每颗种子找到需要它的同学。</span></p></div>
+<div class="phil-card"><svg class="" viewBox="0 0 48 48" role="img" aria-label="SonTa crescent and seed" xmlns="http://www.w3.org/2000/svg"><path d="M31.5 5.5A19 19 0 1 0 42.5 34 22.5 22.5 0 0 1 31.5 5.5Z" fill="#C6A15B"/><ellipse cx="25" cy="31" rx="5.2" ry="7" fill="#3A7D5E"/><path d="M25 25c0-5 2.8-8.4 7.5-9.6-.4 5-2.9 8.2-7.5 9.6Zm0 0c-.2-4.4-2.5-7.3-6.6-8.4.4 4.4 2.6 7.2 6.6 8.4Z" fill="#3A7D5E"/></svg><h3><span data-lang="en">Equal</span><span data-lang="zh">平等</span></h3><p><span data-lang="en">Classmates meet as peers, within the same school community.</span><span data-lang="zh">同校同学以同辈身份相遇、互助。</span></p></div>
+<div class="phil-card"><svg class="" viewBox="0 0 48 48" role="img" aria-label="SonTa crescent and seed" xmlns="http://www.w3.org/2000/svg"><path d="M31.5 5.5A19 19 0 1 0 42.5 34 22.5 22.5 0 0 1 31.5 5.5Z" fill="#C6A15B"/><ellipse cx="25" cy="31" rx="5.2" ry="7" fill="#3A7D5E"/><path d="M25 25c0-5 2.8-8.4 7.5-9.6-.4 5-2.9 8.2-7.5 9.6Zm0 0c-.2-4.4-2.5-7.3-6.6-8.4.4 4.4 2.6 7.2 6.6 8.4Z" fill="#3A7D5E"/></svg><h3><span data-lang="en">No transaction pressure</span><span data-lang="zh">无交易压迫感</span></h3><p><span data-lang="en">Sharing first — warm, equal, and free of transaction pressure.</span><span data-lang="zh">分享优先——温暖、平等、无交易压迫感。</span></p></div>
+</div></div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><p class="eyebrow"><span data-lang="en">Built on trust</span><span data-lang="zh">信任要点</span></p><h2><span data-lang="en">Clear boundaries, by design.</span><span data-lang="zh">边界清晰，源于设计。</span></h2></div>
+<div class="trust">
+<div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.8 7-11a7 7 0 1 0-14 0c0 5.2 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/><path d="M4 4l16 16"/></svg><h3>No location</h3><p><span data-lang="en">No location permission, no coordinates uploaded. Places are optional text you type.</span><span data-lang="zh">不申请定位权限、不上传坐标；地点为选填文本。</span></p></div>
+<div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h12v3"/><path d="M4 7v10a2 2 0 0 0 2 2h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1H6a2 2 0 0 1-2-2Z"/><path d="M4 4l16 16"/></svg><h3>No fees, no funds</h3><p><span data-lang="en">No in-app payments. Prices are reference-only and settled offline in person.</span><span data-lang="zh">无 App 内支付；价格仅供参考，线下当面结算。</span></p></div>
+<div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.6v5.6c0 4.6-3 7.8-7 9.8-4-2-7-5.2-7-9.8V5.6L12 3Z"/><path d="m9 11.8 2.1 2.1L15.4 9.6"/></svg><h3>Same-school verified</h3><p><span data-lang="en">Posting and messaging require a verified same-school .edu email — domain only.</span><span data-lang="zh">发布与私信须验证同校 .edu 邮箱——仅看域名。</span></p></div>
+<div class="trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><path d="M2.8 20c.5-3 2.1-4.7 4.2-4.7 1.2 0 2.3.6 3 1.7.7-1.1 1.8-1.7 3-1.7s2.3.6 3 1.7c.7-1.1 1.8-1.7 3-1.7 2.1 0 3.7 1.7 4.2 4.7"/></svg><h3>Public handoffs</h3><p><span data-lang="en">Meet in public campus places, inspect in person, review optionally.</span><span data-lang="zh">在校园公共场所见面、当面验货、自愿互评。</span></p></div>
+</div></div></section></main>
+<footer><div class="foot"><div class="foot-grid">
+<div><div class="foot-brand"><svg class="" viewBox="0 0 48 48" role="img" aria-label="SonTa crescent and seed" xmlns="http://www.w3.org/2000/svg"><path d="M31.5 5.5A19 19 0 1 0 42.5 34 22.5 22.5 0 0 1 31.5 5.5Z" fill="#C6A15B"/><ellipse cx="25" cy="31" rx="5.2" ry="7" fill="#3A7D5E"/><path d="M25 25c0-5 2.8-8.4 7.5-9.6-.4 5-2.9 8.2-7.5 9.6Zm0 0c-.2-4.4-2.5-7.3-6.6-8.4.4 4.4 2.6 7.2 6.6 8.4Z" fill="#3A7D5E"/></svg><span>SonTa</span></div><p><span data-lang="en">Campus swap and peer help, within your own school.</span><span data-lang="zh">同校同学之间的校园互助分享。</span></p></div>
+<div><h4>Product</h4><ul><li><a href="index.html"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a></li><li><a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">技术支持</span></a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="privacy.html"><span data-lang="en">Privacy Policy</span><span data-lang="zh">隐私政策</span></a></li><li><a href="terms.html"><span data-lang="en">Terms of Service</span><span data-lang="zh">用户协议</span></a></li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="mailto:support@fecrso.com">support@fecrso.com</a></li></ul></div>
+</div><div class="legal-line"><span>© 2026 <span class="ph">[待定版:OPERATOR_LEGAL_NAME]</span> · <span data-lang="en">SonTa is an independent service and is not affiliated with or endorsed by any university.</span><span data-lang="zh">SonTa 为独立服务，与任何大学无隶属或背书关系。</span></span><strong><span data-lang="en">DRAFT — not for publication</span><span data-lang="zh">草稿备料版 — 暂勿发布</span></strong></div></div></footer>
 
 <script>
 (function(){
