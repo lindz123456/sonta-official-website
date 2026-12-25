@@ -1,260 +1,159 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0B6FE0">
-<title>Terms of Service · SonTa</title><meta name="description" content="SonTa — campus swap and peer help for university students.">
-<style>*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#14202e;background:#fff;line-height:1.65}
-header{border-bottom:1px solid #e3ebf5;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-.logo{font-weight:800;font-size:22px;color:#0B6FE0;text-decoration:none}nav a{margin-left:18px;color:#335;text-decoration:none;font-size:15px}
-main{max-width:880px;margin:0 auto;padding:40px 24px 64px}h1{font-size:38px;line-height:1.2;margin:.2em 0}h2{margin-top:1.6em;color:#0B6FE0}
-.hero{text-align:center;padding:48px 0 24px}.sub{color:#5a6b7d;font-size:18px}
-.btn{display:inline-block;background:#0B6FE0;color:#fff;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:600}
-.btn.disabled{background:#9db8d2;pointer-events:none}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0}
-.card{border:1px solid #e3ebf5;border-radius:16px;padding:20px}.card h3{margin-top:0}
-.draft{background:#fff7e6;border:1px solid #f0c36d;border-radius:12px;padding:14px 18px;margin:20px 0;font-size:14px}
-.ph{background:#ffe9e9;padding:0 4px;border-radius:4px;font-weight:600}
-footer{border-top:1px solid #e3ebf5;padding:24px;text-align:center;color:#5a6b7d;font-size:14px}
-.lang button{border:1px solid #0B6FE0;background:#fff;color:#0B6FE0;border-radius:999px;padding:4px 14px;cursor:pointer}
-[lang=zh]{display:none}body.zh [lang=zh]{display:block}body.zh [lang=en]{display:none}
-pre{white-space:pre-wrap;font-family:inherit}@media (max-width:640px){header{padding:12px 16px}nav{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}nav a{margin-left:0;padding:6px 0}main{padding:24px 16px 48px}h1{font-size:30px}.sub{font-size:16px}.hero{padding:28px 0 12px}.cards{grid-template-columns:1fr}.btn{display:block;text-align:center;padding:14px 20px}.lang button{min-height:36px;padding:6px 14px}footer{padding:20px 16px}table{display:block;overflow-x:auto}}:focus-visible{outline:3px solid #5CA5F0;outline-offset:2px}nav a,.lang button{min-height:44px;display:inline-flex;align-items:center}@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}img{max-width:100%;height:auto}</style></head><body>
-<header><a class="logo" href="index.html">SonTa 松塔</a>
-<nav><a href="index.html">Home 首页</a><a href="privacy.html">Privacy 隐私</a><a href="terms.html">Terms 条款</a><a href="support.html">Support 支持</a>
-<span class="lang"><button type="button" aria-label="English" onclick="setLang('en')">EN</button> <button type="button" aria-label="中文" onclick="setLang('zh')">中文</button></span></nav></header>
-<main><div class="draft"><strong>DRAFT — DO NOT PUBLISH YET.</strong> Four pending items are highlighted: operator legal name, contact email, effective date, and domain/brand confirmation. Finalize all placeholders and remove this banner before publishing.<br><strong>草稿——暂勿发布。</strong>四项待定已高亮：运营主体法定名、联系邮箱、生效日、域名/品牌关系。四项定版、占位清零并删除本提示后方可上线。</div><div lang="en"><pre>SonTa Terms of Service
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fbfbfd">
+<title data-en="Terms of Service · SonTa" data-zh="用户协议 · SonTa">Terms of Service · SonTa</title>
+<meta name="description" data-en="SonTa Terms of Service." data-zh="SonTa 用户协议。" content="SonTa Terms of Service.">
+<style>
+:root{--ink:#1d1d1f;--muted:#6e6e73;--blue:#0B6FE0;--sky:#5CA5F0;--gold:#c9a24b;--pine:#2e7d5b;--line:#d2d2d7;--wash:#f5f5f7;--draft:#fff8e6;--draft-line:#e8c877}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+[data-lang="zh"]{display:none}body.zh [data-lang="zh"]{display:revert}body.zh [data-lang="en"]{display:none}
+header{position:sticky;top:0;z-index:10;background:rgba(251,251,253,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+.nav{max-width:1024px;margin:0 auto;padding:0 22px;min-height:52px;display:flex;align-items:center;gap:28px}
+.logo{display:inline-flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;font-weight:600;font-size:19px;letter-spacing:-.02em;white-space:nowrap}
+.mark{width:22px;height:26px;border-radius:11px 11px 5px 5px;background:linear-gradient(180deg,var(--sky),var(--blue) 58%,var(--pine));position:relative;flex:none}
+.mark:after{content:"";position:absolute;left:50%;top:3px;bottom:3px;width:1.5px;background:rgba(255,255,255,.85);transform:translateX(-50%)}
+nav{display:flex;align-items:center;gap:26px;margin-left:auto}nav a{color:rgba(29,29,31,.82);text-decoration:none;font-size:13px;min-height:44px;display:inline-flex;align-items:center}nav a:hover{color:#000}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:rgba(255,255,255,.7)}
+.lang button{border:0;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:999px;cursor:pointer;min-height:32px}
+.lang button[aria-pressed="true"]{background:var(--ink);color:#fff}
+main{max-width:980px;margin:0 auto;padding:0 22px}
+.draft{margin:22px auto 0;max-width:760px;background:var(--draft);border:1px solid var(--draft-line);border-radius:14px;padding:13px 18px;font-size:13.5px;text-align:center}
+.ph{background:#ffe9e9;border-radius:4px;padding:0 4px;font-weight:600;white-space:nowrap}
+.hero{text-align:center;padding:96px 0 72px}.eyebrow{color:var(--blue);font-weight:600;font-size:15px;letter-spacing:.02em}
+h1{font-size:56px;line-height:1.08;letter-spacing:-.025em;font-weight:700;margin:14px auto 18px;max-width:820px}
+.sub{color:var(--muted);font-size:21px;line-height:1.45;max-width:720px;margin:0 auto 34px}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 26px;border-radius:999px;font-size:16px;font-weight:500}
+.btn.disabled{background:#e8e8ed;color:#86868b}
+.accent{width:54px;height:3px;border-radius:2px;margin:44px auto 0;background:linear-gradient(90deg,var(--gold),var(--pine))}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:18px 0 84px}
+.card{background:var(--wash);border-radius:20px;padding:34px 30px}.card .glyph{font-size:30px;line-height:1;margin-bottom:18px}
+.card h3{font-size:22px;letter-spacing:-.01em;margin:0 0 10px}.card p{color:var(--muted);margin:0;font-size:15.5px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:72px 0 96px;border-top:1px solid #e8e8ed}
+.split h2,.legal h2{font-size:30px;letter-spacing:-.02em;margin:0 0 16px}.split p{color:var(--muted);font-size:17px;margin:0}
+.steps{margin:0;padding:0;list-style:none}.steps li{padding:14px 0;border-bottom:1px solid #e8e8ed;color:var(--muted);font-size:16px}.steps b{color:var(--ink);font-weight:600}
+.page{max-width:760px;margin:0 auto;padding:72px 0 96px}.page h1{font-size:44px;margin-left:0}
+.lede{color:var(--muted);font-size:19px}.mail{color:var(--blue);text-decoration:none;font-weight:600}
+.faq{margin-top:48px}.faq h3{font-size:19px;margin:34px 0 6px}.faq p{color:var(--muted);margin:0;font-size:16px}
+.legal{max-width:760px;margin:0 auto;padding:64px 0 96px}.legal h1{font-size:42px;margin-left:0}
+.legal h2{font-size:23px;margin:44px 0 12px}.legal h3{font-size:18px;margin:28px 0 8px}
+.legal p,.legal li{color:#3a3a3c;font-size:16px}.legal ul{padding-left:22px}.legal li{margin:7px 0}
+.meta{color:var(--muted);font-size:14.5px}.note{background:var(--wash);border-radius:14px;padding:16px 20px;color:var(--muted);font-size:14.5px}
+footer{border-top:1px solid #e8e8ed;background:var(--wash);color:var(--muted);font-size:13px}
+.foot{max-width:1024px;margin:0 auto;padding:30px 22px 40px;text-align:center}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+@media(max-width:760px){.nav{gap:14px;padding:0 16px}nav{gap:15px}nav a{font-size:12.5px}.logo span.word{display:none}
+h1{font-size:38px}.sub{font-size:18px}.hero{padding:64px 0 52px}.cards{grid-template-columns:1fr;margin-bottom:56px}
+.split{grid-template-columns:1fr;gap:36px;padding:52px 0 64px}.page,.legal{padding:48px 0 64px}.page h1,.legal h1{font-size:34px}}
+@media(max-width:430px){nav a.hide-s{display:none}.lang button{padding:5px 10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><div class="nav"><a class="logo" href="index.html"><span class="mark" aria-hidden="true"></span><span class="word">SonTa</span></a>
+<nav aria-label="Primary">
+<a href="index.html"><span data-lang="en">Home</span><span data-lang="zh">首页</span></a>
+<a class="hide-s" href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私</span></a>
+<a class="hide-s" href="terms.html"><span data-lang="en">Terms</span><span data-lang="zh">条款</span></a>
+<a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">支持</span></a>
+<span class="lang" role="group" aria-label="Language / 语言"><button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="zh" aria-pressed="false">中</button></span>
+</nav></div></header>
+<main><div class="draft" role="note"><span data-lang="en"><strong>DRAFT — not for publication.</strong> Two items remain pending: operator legal name and effective date. Placeholders must be finalized and this banner removed before launch.</span><span data-lang="zh"><strong>草稿——暂勿发布。</strong>仍有两项待定：运营主体法定名与生效日。占位清零并删除本提示后方可正式上线。</span></div><section class="legal"><div data-lang="en"><h1>SonTa Terms of Service</h1>
+<p>Effective date: <span class="ph">[待定版:EFFECTIVE_DATE]</span> Last updated: <span class="ph">[待定版:EFFECTIVE_DATE]</span></p>
+<p>Welcome to SonTa. SonTa is a campus community app where students at the same U.S. university can share and swap items, exchange textbooks and dorm essentials, and offer or request peer help. Anyone can browse public posts from our launch campus, UT Austin. Posting, messaging, sign-ups and helping require a verified same-school .edu email. Navigation is Items / Skills / Post / Plaza / Profile, and Plaza contains Requests and Invites. These Terms of Service (&quot;Terms&quot;) govern your use of the SonTa app and services (the &quot;Service&quot;). By creating an account or using the Service, you agree to these Terms and to our Privacy Policy. If you do not agree, do not use the Service.</p>
+<h2>1. Eligibility and Accounts</h2>
+<ul><li>You must be at least 17 years old and a student (or recent member) of a U.S. college or university to use SonTa.</li><li>Anyone may browse public UT Austin posts read-only. Posting, messaging, viewing profiles, signing up for Invites, and helping on Requests require a verified same-school .edu email. Your email domain alone determines your school community. Guests and non-.edu accounts cannot interact.</li><li>You are responsible for your account, your password, and all activity under your account. Provide accurate information, keep it up to date, and notify us promptly of unauthorized use.</li><li>One person, one account. Do not impersonate another person or misrepresent your school affiliation. Using another person&#x27;s .edu email to access a school community you do not belong to is prohibited.</li></ul>
+<h2>2. The Service: A Community Board, Not a Store</h2>
+<p>SonTa is a peer-to-peer community board. We provide the platform for students to post items and requests, message each other, arrange in-person handoffs, and review each other. SonTa is not a party to any transaction or arrangement between users.</p>
+<ul><li>No payments: No in-app payments. SonTa does not process, hold, escrow, or guarantee any payment or transaction. Prices are for reference; settle in person, directly between users, outside the app. Request fees are Free, Paid, or TBD (default Free) and are likewise settled in person; SonTa never collects or holds that money.</li><li>No guarantee: We do not inspect, verify, or guarantee any item, service, listing, user, or handoff. We do not guarantee that items are as described, that services will be performed, or that any user will show up.</li><li>Your judgment: You are solely responsible for deciding whether to meet, swap, buy, sell, lend, or help, and for inspecting items before completing any exchange.</li><li>Requests and helper selection: On a Plaza Request, same-school users may tap &quot;I can help&quot; to offer help. The poster chooses one helper; SonTa does not assign, dispatch, or guarantee any helper. Either side may withdraw or cancel as provided in the app.</li><li>Invites disclaimer: Invites are same-school activities posted by users, with sign-ups and capacity limits. SonTa only connects students; it does not organize, supervise, or guarantee offline activities, attendance, or safety. By signing up you acknowledge the safety notice shown in the app and assume the risks of attending.</li><li>AI assistance: AI drafts suggestions locally only. Nothing is posted or sent until you review and confirm it, and you are responsible for any content you confirm. AI history syncs privately to your account; message summaries are generated on your device and are not uploaded.</li><li>No location collection: SonTa does not collect your geographic location and requests no location permission. Any place shown is optional text you type.</li><li>Completion and auto-confirmation: Completion is confirmed by both sides (one side initiates, the other confirms). If the other side does not respond, sales, exchanges, skills, gifts, and Requests may auto-confirm after 72 hours, and Invites 24 hours after the poster marks them ended. Lending never auto-confirms: return must always be confirmed manually. Raising a dispute in the app pauses auto-confirmation. Completion may trigger optional reviews and Pine Points.</li></ul>
+<h2>3. Safety Rules for Handoffs</h2>
+<ul><li>Meet only in public, well-lit campus areas (for example, the library, student center, or dorm lobby). Do not meet in private residences or isolated locations.</li><li>Tell a friend where you are going, meet during busy hours, and trust your instincts. You may cancel any meetup at any time.</li><li>Never pay in advance to someone you have not met.</li><li>Verify transfers in your own banking app — screenshots can be faked. Do not refund &quot;overpayments&quot; or act on payment screenshots alone.</li><li>Never share financial account details, verification codes, or passwords with other users. SonTa will never ask for your password.</li><li>The platform does not guarantee items, services, or personal safety. You assume all risk arising from in-person meetings and exchanges.</li></ul>
+<h2>4. User Conduct</h2>
+<p>You agree not to:</p>
+<ul><li>Post false, misleading, or fraudulent listings, or engage in scams, including advance-payment and shipping scams;</li><li>Harass, threaten, stalk, intimidate, or discriminate against other users;</li><li>Post content that is unlawful, defamatory, obscene, hateful, or that promotes violence or self-harm;</li><li>List prohibited items or services (Section 5);</li><li>Spam, advertise unrelated commercial services, or solicit users off the platform for commercial purposes;</li><li>Collect or harvest other users&#x27; personal information;</li><li>Interfere with the Service, attempt unauthorized access, scrape data, or reverse engineer the app except as permitted by law;</li><li>Violate any applicable law, university policy, or these Terms.</li></ul>
+<h2>5. Prohibited Content and Items</h2>
+<p>You may not list, offer, or request:</p>
+<ul><li>Illegal goods or services, stolen property, or counterfeit items;</li><li>Alcohol, tobacco, vaping products, cannabis, controlled substances, or prescription medication;</li><li>Weapons, firearms, ammunition, or explosives;</li><li>Academic dishonesty services, including completing assignments, exams, or papers for others, or selling exam answers;</li><li>Personal data of others, financial instruments, gift-card or account resale schemes;</li><li>Any item or service whose sale or transfer is restricted by law or by your university.</li></ul>
+<h2>6. Your Content and License</h2>
+<p>You own the content you post (posts, photos, messages, comments, reviews). By posting content, you grant SonTa a non-exclusive, worldwide, royalty-free license to host, store, reproduce, display, and distribute that content solely to operate, promote, and improve the Service (for example, showing your post to students at your school). This license ends when you delete the content or your account, except for content already shared with others (such as messages in another user&#x27;s conversation) and backup copies purged on our regular cycle.</p>
+<p>You represent that you have the rights to the content you post and that it does not infringe anyone&#x27;s intellectual property or privacy rights. Do not post photos or information of other people without their permission.</p>
+<h2>7. Content Moderation</h2>
+<p>We may, but are not obligated to, review, remove, or restrict content and accounts that violate these Terms or that we reasonably believe harm users or the community. Users can report posts, messages, and users in the app and can block other users. We aim to review reports promptly, generally within 24 hours, and may remove content, suspend, or terminate accounts without prior notice for serious or repeated violations. We may preserve and disclose information where required by law or to protect safety.</p>
+<h2>8. Reviews</h2>
+<p>Reviews are optional two-way star reviews after completion; no review is required. Reviews must be honest, based on an actual handoff or interaction, and free of harassment or personal data. You may not review yourself, trade reviews, or offer incentives for positive reviews. We may remove reviews that violate these Terms.</p>
+<h2>9. Intellectual Property</h2>
+<p>The SonTa name, logo, app design, and software are owned by SonTa or its licensors and are protected by intellectual property laws. These Terms do not grant you any right to use our trademarks or branding. If you believe content on SonTa infringes your copyright, contact us at <span class="ph">support@fecrso.com</span> with the information required by the Digital Millennium Copyright Act, and we will respond as required by law.</p>
+<h2>10. Third-Party Services</h2>
+<p>The Service uses third-party providers, including Cloudinary for image hosting and Resend for transactional email, as described in our Privacy Policy. We are not responsible for third-party services or content outside our control.</p>
+<h2>11. Termination</h2>
+<p>You may stop using the Service and delete your account at any time in the app (Settings &gt; Delete Account). We may suspend or terminate your account if you violate these Terms, create risk or legal exposure, or if required by law. Sections that by their nature should survive termination (including Sections 2, 6, 9, 12, 13, and 14) will survive.</p>
+<h2>12. Disclaimers</h2>
+<p>THE SERVICE IS PROVIDED &quot;AS IS&quot; AND &quot;AS AVAILABLE,&quot; WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE SERVICE WILL BE UNINTERRUPTED, SECURE, OR ERROR-FREE, OR THAT ANY ITEM, SERVICE, OR USER IS AS DESCRIBED. NOTHING IN THESE TERMS LIMITS LIABILITY THAT CANNOT BE LIMITED UNDER APPLICABLE LAW.</p>
+<h2>13. Limitation of Liability</h2>
+<p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, SonTa AND ITS OPERATORS, OFFICERS, AND AGENTS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM YOUR USE OF THE SERVICE OR ANY INTERACTION OR TRANSACTION WITH OTHER USERS, WHETHER IN PERSON OR ONLINE. OUR TOTAL LIABILITY FOR ANY CLAIM ARISING FROM THE SERVICE WILL NOT EXCEED THE GREATER OF USD $100 OR THE AMOUNTS YOU PAID US (IF ANY) IN THE 12 MONTHS BEFORE THE CLAIM. YOU ARE RESPONSIBLE FOR YOUR INTERACTIONS WITH OTHER USERS; WE ARE NOT LIABLE FOR THE CONDUCT OF ANY USER.</p>
+<h2>14. Indemnification</h2>
+<p>You agree to indemnify and hold harmless SonTa and its operators from claims, damages, and expenses (including reasonable attorneys&#x27; fees) arising from your content, your use of the Service, your transactions or meetings with other users, or your violation of these Terms or applicable law.</p>
+<h2>15. Dispute Resolution and Governing Law</h2>
+<p>These Terms are governed by the laws of the State of Texas, without regard to conflict-of-laws rules. Before filing a claim, you agree to contact us at <span class="ph">support@fecrso.com</span> and attempt to resolve the dispute informally for at least 30 days.</p>
+<p>Arbitration: Except for claims that qualify for small claims court and claims for injunctive relief, disputes arising from these Terms or the Service will be resolved by binding individual arbitration administered by the American Arbitration Association under its Consumer Arbitration Rules, in Texas or by remote hearing where permitted. You and SonTa waive the right to a jury trial and to participate in class actions or class-wide arbitration. If this arbitration agreement is found unenforceable, disputes will be resolved exclusively in the state or federal courts located in Texas, and you consent to their jurisdiction.</p>
+<h2>16. Changes to These Terms</h2>
+<p>We may update these Terms from time to time. If we make material changes, we will notify you in the app or by email before they take effect. Continued use of the Service after changes take effect means you accept the updated Terms.</p>
+<h2>17. Contact</h2>
+<p>Questions about these Terms: <span class="ph">support@fecrso.com</span></p></div><div data-lang="zh"><h1>SonTa 用户协议</h1>
+<p class="meta">生效日 / 最后更新：<span class="ph">[待定版:EFFECTIVE_DATE]</span></p>
+<p>欢迎使用 SonTa。SonTa 是校园社区应用，同校的美国大学生可在此分享与交换物品、交换教材与宿舍用品，并提供或请求同伴互助。任何人可浏览首发校 UT Austin 的公开帖子；发布、私信、报名与举手帮忙须验证同校 .edu 邮箱。底部导航为物品 / 技能 / 发布 / 广场 / 我的，广场包含求助与邀约。本用户协议（下称「本协议」）约束你对 SonTa 应用与服务（下称「本服务」）的使用。创建账号或使用本服务，即表示你同意本协议与我们的隐私政策。如不同意，请勿使用本服务。</p>
+<h2>1. 资格与账号</h2>
+<ul><li>你须年满 17 岁，且为美国学院或大学的学生（或近期成员），方可使用 SonTa。</li><li>任何人可只读浏览 UT Austin 公开帖子。发布、私信、查看主页、报名邀约与举手帮忙须验证同校 .edu 邮箱；邮箱域名单独决定你的学校社区。游客与非 .edu 账号不可互动。</li><li>你对自己的账号、密码及账号下的全部活动负责。请提供准确信息并及时更新，发现未经授权的使用应立即通知我们。</li><li>一人一号。不得冒充他人或虚报学校归属；使用他人的 .edu 邮箱进入你不属于的学校社区属禁止行为。</li></ul>
+<h2>2. 本服务：社区公告板，而非商店</h2>
+<p>SonTa 是同伴互助的社区公告板。我们提供平台供学生发布物品与求助、互发私信、安排线下交接并互评。SonTa 不是用户之间任何交易或安排的一方。</p>
+<ul><li>无支付：App 内无支付。SonTa 不处理、持有、托管或担保任何支付或交易。价格仅供参考，由用户线下当面自行结算。求助费用分为免费、有偿或待定（默认免费），同样线下结算；SonTa 从不收取或持有该等款项。</li><li>无担保：我们不检查、验证或担保任何物品、服务、帖子、用户或交接，不保证物品与描述相符、服务会被履行，或任何用户会到场。</li><li>自行判断：是否见面、交换、购买、出售、出借或帮忙，以及在完成交换前检查物品，均由你自行负责决定。</li><li>求助与帮忙者选择：在广场求助中，同校用户可点「我来帮」表示愿意帮忙，由发布者选择一位帮忙者；SonTa 不指派、调度或担保任何帮忙者。双方可按 App 内方式退出或取消。</li><li>邀约免责：邀约是用户发布的同校活动，含报名与人数上限。SonTa 仅连接学生，不组织、监督或担保线下活动、出席或安全。报名即表示你确认已阅 App 内安全提示，并承担参加的风险。</li><li>AI 辅助：AI 仅在本地起草建议。未经你审阅确认，任何内容都不会发布或发送；你对确认的内容负责。AI 历史私密同步到你的账号；消息摘要在你的设备上生成，不上传。</li><li>不收集定位：SonTa 不收集你的地理位置，不申请定位权限。地点只是你输入的选填文本。</li><li>完成与自动确认：完成由双方确认（一方发起、另一方确认）。如对方未回应，售卖、交换、技能、赠送与求助可在 72 小时后自动确认，邀约在发布者标记结束后 24 小时自动确认。出借永不自动确认：归还必须手动确认。在 App 内提出异议将暂停自动确认。完成可能触发自愿评价与松果值。</li></ul>
+<h2>3. 交接安全规则</h2>
+<ul><li>仅在公共、明亮的校园区域见面（例如图书馆、学生中心或宿舍大厅），不要在私人住所或偏僻地点见面。</li><li>告知朋友你的去向，在人多的时段见面，相信直觉。你可随时取消见面。</li><li>切勿向未曾见面的人预付任何款项。</li><li>在自己的银行 App 内核实转账——截图可以伪造。不要退还所谓「多付」款项，也不要仅凭付款截图行事。</li><li>切勿向其他用户透露财务账号信息、验证码或密码。SonTa 绝不会索要你的密码。</li><li>平台不担保物品、服务或人身安全。你承担线下见面与交换的全部风险。</li></ul>
+<h2>4. 用户行为</h2>
+<p>你同意不从事以下行为：</p>
+<ul><li>发布虚假、误导或欺诈性帖子，或实施诈骗，包括预付与邮寄诈骗；</li><li>骚扰、威胁、跟踪、恐吓或歧视其他用户；</li><li>发布违法、诽谤、淫秽、仇恨性内容，或宣扬暴力或自残的内容；</li><li>发布违禁物品或服务（第 5 节）；</li><li>发送垃圾信息、为无关商业服务打广告，或招揽用户到平台外进行商业活动；</li><li>收集或抓取其他用户的个人信息；</li><li>干扰本服务、试图未经授权访问、抓取数据，或在法律允许范围外逆向工程本应用；</li><li>违反任何适用法律、大学政策或本协议。</li></ul>
+<h2>5. 违禁内容与物品</h2>
+<p>你不得发布、提供或求购：</p>
+<ul><li>非法物品或服务、赃物或假冒物品；</li><li>酒精、烟草、电子烟产品、大麻、管制物质或处方药；</li><li>武器、枪支、弹药或爆炸物；</li><li>学术不端服务，包括代写作业、代考、代写论文，或出售考试答案；</li><li>他人的个人数据、金融工具、礼品卡或账号转售计划；</li><li>法律或你所在大学限制出售或转让的任何物品或服务。</li></ul>
+<h2>6. 你的内容与许可</h2>
+<p>你拥有你发布的内容（帖子、照片、消息、评论、评价）。发布内容即授予 SonTa 非独占、全球性、免版税的许可，以托管、存储、复制、展示与分发该内容，但仅用于运营、推广与改进本服务（例如向同校学生展示你的帖子）。该许可在你删除内容或账号时终止，但已与他人共享的内容（如他人对话中的消息）以及按常规周期清除的备份副本除外。你声明你有权发布该内容，且其不侵犯任何人的知识产权或隐私权。未经许可，不要发布他人的照片或信息。</p>
+<h2>7. 内容审核</h2>
+<p>我们可能（但无义务）审核、移除或限制违反本协议、或我们合理认为危害用户或社区的内容与账号。用户可在 App 内举报帖子、消息与用户，并屏蔽其他用户。我们力求及时审核举报，通常在 24 小时内，并可对严重或屡次违规在不事先通知的情况下移除内容、暂停或终止账号。法律要求或为保护安全时，我们可能保存并披露相关信息。</p>
+<h2>8. 评价</h2>
+<p>评价为完成后自愿的双向星级评价，并非强制。评价须诚实、基于真实交接或互动，且不含骚扰或个人数据。你不得评价自己、交换评价或以奖励换取好评。我们可能移除违反本协议的评价。</p>
+<h2>9. 知识产权</h2>
+<p>SonTa 名称、标志、应用设计与软件归 SonTa 或其许可方所有，受知识产权法保护。本协议不授予你使用我们商标或品牌标识的任何权利。如你认为 SonTa 上的内容侵犯你的版权，请按《数字千年版权法》要求的信息联系 support@fecrso.com，我们将依法回应。</p>
+<h2>10. 第三方服务</h2>
+<p>本服务使用第三方服务商，包括用于图片托管的 Cloudinary 与用于事务邮件的 Resend，详见隐私政策。我们不对我们无法控制的第三方服务或内容负责。</p>
+<h2>11. 终止</h2>
+<p>你可随时停止使用本服务并在 App 内删除账号（设置 &gt; 删除账号）。如你违反本协议、造成风险或法律责任，或法律要求，我们可暂停或终止你的账号。依其性质应在终止后继续有效的条款（包括第 2、6、9、12、13 与 14 节）继续有效。</p>
+<h2>12. 免责声明</h2>
+<p>本服务按「现状」与「可用」状态提供，不附带任何明示或默示保证，包括适销性、特定用途适用性与不侵权的保证。我们不保证本服务不间断、安全或无错误，也不保证任何物品、服务或用户与描述相符。本协议任何内容均不限制适用法律下不可限制的责任。</p>
+<h2>13. 责任限制</h2>
+<p>在法律允许的最大范围内，SonTa 及其运营方、高级职员与代理人不对因使用本服务或与任何其他用户的互动、见面或交易而产生的间接、附带、特殊、后果性或惩罚性损害，或利润、数据或商誉损失承担责任，无论基于合同、侵权或其他理论。我们对任何索赔的总责任不超过 100 美元，或你在索赔前 12 个月内向我们支付的金额（如有）中的较高者。你对自己与其他用户的互动负责；我们不对其他用户的行为负责。</p>
+<h2>14. 赔偿</h2>
+<p>你同意就因你的内容、你对本服务的使用、你与其他用户的交易或见面，或你违反本协议或适用法律而产生的索赔、损害与费用（包括合理律师费），向 SonTa 及其运营方作出赔偿并使其免受损害。</p>
+<h2>15. 争议解决与管辖法律</h2>
+<p>本协议受德克萨斯州法律管辖，不考虑法律冲突规则。提起索赔前，你同意先联系 support@fecrso.com，并尝试以非正式方式解决争议至少 30 天。仲裁：除符合小额索赔法院条件及寻求禁令救济的索赔外，因本协议或本服务产生的争议将由美国仲裁协会按其消费者仲裁规则进行有约束力的个人仲裁，在德克萨斯州或在允许时以远程听证方式进行。你与 SonTa 放弃陪审团审判权，以及参与集体诉讼或集体仲裁的权利。如该仲裁协议被认定不可执行，争议将专属提交位于德克萨斯州的州或联邦法院，你同意其管辖。</p>
+<h2>16. 本协议的变更</h2>
+<p>我们可能不时更新本协议。如有重大变更，我们将在变更生效前通过 App 内或邮件通知你。变更生效后继续使用本服务，即表示你接受更新后的协议。</p>
+<h2>17. 联系</h2>
+<p>如对本协议有疑问：support@fecrso.com</p>
+<p class="note">中文版为完整译述；如与英文版不一致，以英文版为准。</p></div></section></main>
+<footer><div class="foot">© 2026 <span class="ph">[待定版:OPERATOR_LEGAL_NAME]</span> · <span data-lang="en">SonTa is an independent service and is not affiliated with or endorsed by any university.</span><span data-lang="zh">SonTa 为独立服务，与任何大学无隶属或背书关系。</span><br><strong><span data-lang="en">DRAFT — not for publication</span><span data-lang="zh">草稿备料版 — 暂勿发布</span></strong></div></footer>
 
-Effective date: <span class="ph">[待定版:EFFECTIVE_DATE]</span>
-Last updated: <span class="ph">[待定版:EFFECTIVE_DATE]</span>
-
-Welcome to SonTa. SonTa is a campus community app where students at the same
-U.S. university can share and swap items, exchange textbooks and dorm
-essentials, and offer or request peer help. Anyone can browse public posts
-from our launch campus, UT Austin. Posting, messaging, sign-ups and helping
-require a verified same-school .edu email. Navigation is Items / Skills /
-Post / Plaza / Profile, and Plaza contains Requests and Invites. These Terms of Service (&quot;Terms&quot;)
-govern your use of the SonTa app and services (the &quot;Service&quot;). By creating an
-account or using the Service, you agree to these Terms and to our Privacy
-Policy. If you do not agree, do not use the Service.
-
-1. Eligibility and Accounts
-
-- You must be at least 17 years old and a student (or recent member) of a
-  U.S. college or university to use SonTa.
-- Anyone may browse public UT Austin posts read-only. Posting, messaging,
-  viewing profiles, signing up for Invites, and helping on Requests require
-  a verified same-school .edu email. Your email domain alone determines
-  your school community. Guests and non-.edu accounts cannot interact.
-- You are responsible for your account, your password, and all activity under
-  your account. Provide accurate information, keep it up to date, and notify
-  us promptly of unauthorized use.
-- One person, one account. Do not impersonate another person or misrepresent
-  your school affiliation. Using another person&#x27;s .edu email to access a
-  school community you do not belong to is prohibited.
-
-2. The Service: A Community Board, Not a Store
-
-SonTa is a peer-to-peer community board. We provide the platform for students
-to post items and requests, message each other, arrange in-person handoffs,
-and review each other. SonTa is not a party to any transaction or arrangement
-between users.
-
-- No payments: No in-app payments. SonTa does not process, hold, escrow, or
-  guarantee any payment or transaction. Prices are for reference; settle in
-  person, directly between users, outside the app. Request fees are Free,
-  Paid, or TBD (default Free) and are likewise settled in person; SonTa
-  never collects or holds that money.
-- No guarantee: We do not inspect, verify, or guarantee any item, service,
-  listing, user, or handoff. We do not guarantee that items are as described,
-  that services will be performed, or that any user will show up.
-- Your judgment: You are solely responsible for deciding whether to meet,
-  swap, buy, sell, lend, or help, and for inspecting items before completing
-  any exchange.
-- Requests and helper selection: On a Plaza Request, same-school users may
-  tap &quot;I can help&quot; to offer help. The poster chooses one helper; SonTa does
-  not assign, dispatch, or guarantee any helper. Either side may withdraw
-  or cancel as provided in the app.
-- Invites disclaimer: Invites are same-school activities posted by users,
-  with sign-ups and capacity limits. SonTa only connects students; it does
-  not organize, supervise, or guarantee offline activities, attendance, or
-  safety. By signing up you acknowledge the safety notice shown in the app
-  and assume the risks of attending.
-- AI assistance: AI drafts suggestions locally only. Nothing is posted or
-  sent until you review and confirm it, and you are responsible for any
-  content you confirm. AI history syncs privately to your account; message
-  summaries are generated on your device and are not uploaded.
-- No location collection: SonTa does not collect your geographic location
-  and requests no location permission. Any place shown is optional text
-  you type.
-- Completion and auto-confirmation: Completion is confirmed by both sides
-  (one side initiates, the other confirms). If the other side does not
-  respond, sales, exchanges, skills, gifts, and Requests may auto-confirm
-  after 72 hours, and Invites 24 hours after the poster marks them ended.
-  Lending never auto-confirms: return must always be confirmed manually.
-  Raising a dispute in the app pauses auto-confirmation. Completion may
-  trigger optional reviews and Pine Points.
-
-3. Safety Rules for Handoffs
-
-- Meet only in public, well-lit campus areas (for example, the library,
-  student center, or dorm lobby). Do not meet in private residences or
-  isolated locations.
-- Tell a friend where you are going, meet during busy hours, and trust your
-  instincts. You may cancel any meetup at any time.
-- Never pay in advance to someone you have not met.
-- Verify transfers in your own banking app — screenshots can be faked. Do
-  not refund &quot;overpayments&quot; or act on payment screenshots alone.
-- Never share financial account details, verification codes, or passwords with
-  other users. SonTa will never ask for your password.
-- The platform does not guarantee items, services, or personal safety. You
-  assume all risk arising from in-person meetings and exchanges.
-
-4. User Conduct
-
-You agree not to:
-- Post false, misleading, or fraudulent listings, or engage in scams,
-  including advance-payment and shipping scams;
-- Harass, threaten, stalk, intimidate, or discriminate against other users;
-- Post content that is unlawful, defamatory, obscene, hateful, or that
-  promotes violence or self-harm;
-- List prohibited items or services (Section 5);
-- Spam, advertise unrelated commercial services, or solicit users off the
-  platform for commercial purposes;
-- Collect or harvest other users&#x27; personal information;
-- Interfere with the Service, attempt unauthorized access, scrape data, or
-  reverse engineer the app except as permitted by law;
-- Violate any applicable law, university policy, or these Terms.
-
-5. Prohibited Content and Items
-
-You may not list, offer, or request:
-- Illegal goods or services, stolen property, or counterfeit items;
-- Alcohol, tobacco, vaping products, cannabis, controlled substances, or
-  prescription medication;
-- Weapons, firearms, ammunition, or explosives;
-- Academic dishonesty services, including completing assignments, exams, or
-  papers for others, or selling exam answers;
-- Personal data of others, financial instruments, gift-card or account
-  resale schemes;
-- Any item or service whose sale or transfer is restricted by law or by your
-  university.
-
-6. Your Content and License
-
-You own the content you post (posts, photos, messages, comments, reviews).
-By posting content, you grant SonTa a non-exclusive, worldwide, royalty-free
-license to host, store, reproduce, display, and distribute that content
-solely to operate, promote, and improve the Service (for example, showing
-your post to students at your school). This license ends when you delete the
-content or your account, except for content already shared with others (such
-as messages in another user&#x27;s conversation) and backup copies purged on our
-regular cycle.
-
-You represent that you have the rights to the content you post and that it
-does not infringe anyone&#x27;s intellectual property or privacy rights. Do not
-post photos or information of other people without their permission.
-
-7. Content Moderation
-
-We may, but are not obligated to, review, remove, or restrict content and
-accounts that violate these Terms or that we reasonably believe harm users or
-the community. Users can report posts, messages, and users in the app and can
-block other users. We aim to review reports promptly, generally within 24
-hours, and may remove content, suspend, or terminate accounts without prior
-notice for serious or repeated violations. We may preserve and disclose
-information where required by law or to protect safety.
-
-8. Reviews
-
-Reviews are optional two-way star reviews after completion; no review is
-required. Reviews must be honest, based on an actual handoff or interaction,
-and free of harassment or personal data. You may not review yourself, trade reviews,
-or offer incentives for positive reviews. We may remove reviews that violate
-these Terms.
-
-9. Intellectual Property
-
-The SonTa name, logo, app design, and software are owned by SonTa or its
-licensors and are protected by intellectual property laws. These Terms do not
-grant you any right to use our trademarks or branding. If you believe content
-on SonTa infringes your copyright, contact us at <span class="ph">support@fecrso.com</span> with the
-information required by the Digital Millennium Copyright Act, and we will
-respond as required by law.
-
-10. Third-Party Services
-
-The Service uses third-party providers, including Cloudinary for image
-hosting and Resend for transactional email, as described in our Privacy
-Policy. We are
-not responsible for third-party services or content outside our control.
-
-11. Termination
-
-You may stop using the Service and delete your account at any time in the app
-(Settings &gt; Delete Account). We may suspend or terminate your account if you
-violate these Terms, create risk or legal exposure, or if required by law.
-Sections that by their nature should survive termination (including Sections
-2, 6, 9, 12, 13, and 14) will survive.
-
-12. Disclaimers
-
-THE SERVICE IS PROVIDED &quot;AS IS&quot; AND &quot;AS AVAILABLE,&quot; WITHOUT WARRANTIES OF ANY
-KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS
-FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. WE DO NOT WARRANT THAT THE
-SERVICE WILL BE UNINTERRUPTED, SECURE, OR ERROR-FREE, OR THAT ANY ITEM,
-SERVICE, OR USER IS AS DESCRIBED. NOTHING IN THESE TERMS LIMITS LIABILITY
-THAT CANNOT BE LIMITED UNDER APPLICABLE LAW.
-
-13. Limitation of Liability
-
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, SonTa AND ITS OPERATORS, OFFICERS, AND
-AGENTS WILL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL,
-CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOSS OF PROFITS, DATA, OR
-GOODWILL, ARISING FROM YOUR USE OF THE SERVICE OR ANY INTERACTION OR
-TRANSACTION WITH OTHER USERS, WHETHER IN PERSON OR ONLINE. OUR TOTAL
-LIABILITY FOR ANY CLAIM ARISING FROM THE SERVICE WILL NOT EXCEED THE GREATER
-OF USD $100 OR THE AMOUNTS YOU PAID US (IF ANY) IN THE 12 MONTHS BEFORE THE
-CLAIM. YOU ARE RESPONSIBLE FOR YOUR INTERACTIONS WITH OTHER USERS; WE ARE
-NOT LIABLE FOR THE CONDUCT OF ANY USER.
-
-14. Indemnification
-
-You agree to indemnify and hold harmless SonTa and its operators from claims,
-damages, and expenses (including reasonable attorneys&#x27; fees) arising from
-your content, your use of the Service, your transactions or meetings with
-other users, or your violation of these Terms or applicable law.
-
-15. Dispute Resolution and Governing Law
-
-These Terms are governed by the laws of the State of Texas,
-without regard to conflict-of-laws rules. Before filing a claim, you agree to
-contact us at <span class="ph">support@fecrso.com</span> and attempt to resolve the dispute informally
-for at least 30 days.
-
-Arbitration: Except for claims that qualify for small claims court and
-claims for injunctive relief, disputes arising from these Terms or the
-Service will be resolved by binding individual arbitration administered by
-the American Arbitration Association under its Consumer Arbitration Rules,
-in Texas or by remote hearing where permitted. You and SonTa waive
-the right to a jury trial and to participate in class actions or class-wide
-arbitration. If this arbitration agreement is found unenforceable, disputes
-will be resolved exclusively in the state or federal courts located in
-Texas, and you consent to their jurisdiction.
-
-
-16. Changes to These Terms
-
-We may update these Terms from time to time. If we make material changes, we
-will notify you in the app or by email before they take effect. Continued use
-of the Service after changes take effect means you accept the updated Terms.
-
-17. Contact
-
-Questions about these Terms: <span class="ph">support@fecrso.com</span>
-</pre></div>
-<div lang="zh"><h1>Terms of Service（中文要点）</h1>
-<p><strong>准入：</strong>须年满 17 岁；发布、私信、报名与举手须验证同校 .edu 邮箱，游客仅可浏览首发校公开帖子。</p>
-<p><strong>平台角色：</strong>SonTa 仅提供信息撮合，不组织或担保线下活动，不收款、不托管资金、不提供物流与售后；价格仅供参考，线下自行结算。</p>
-<p><strong>安全：</strong>请在校园公共场所见面、当面验货；SonTa 不是紧急救援服务，遇到危险请立即拨打 911。</p>
-<p><strong>禁止：</strong>处方药转售、诈骗、骚扰及其他违法违规内容；我们可移除内容并暂停或终止账号。</p>
-<p><strong>管辖：</strong>现行稿为 Texas 法律（待律师/主体确认后定版）。</p>
-<p><strong>联系：</strong><span class="ph">support@fecrso.com</span>（生效日 <span class="ph">[待定版:EFFECTIVE_DATE]</span>）</p><p>中文为要点译述，如与英文版不一致，以英文版为准。完整条款请切换 EN 查看。</p></div></main>
-<footer>© 2026 <span class="ph">[待定版:OPERATOR_LEGAL_NAME]</span> · SonTa is an independent service and is not affiliated with or endorsed by any university. SonTa 为独立服务，与任何大学无隶属或背书关系。<br><strong>DRAFT / 草稿备料版 — not for publication / 暂勿发布</strong></footer>
-<script>function setLang(l){document.body.className=l;document.documentElement.lang=l==='zh'?'zh-CN':'en';try{localStorage.setItem('lang',l)}catch(e){}}
-try{var s=localStorage.getItem('lang');if(s)setLang(s)}catch(e){}</script></body></html>
+<script>
+(function(){
+  function apply(l,updateUrl){
+    document.body.classList.toggle('zh',l==='zh');
+    document.documentElement.lang=l==='zh'?'zh-CN':'en';
+    document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.set===l));});
+    var t=document.querySelector('title'); if(t&&t.dataset[l])t.textContent=t.dataset[l];
+    var m=document.querySelector('meta[name="description"]'); if(m&&m.dataset[l])m.setAttribute('content',m.dataset[l]);
+    document.querySelectorAll('a[href$=".html"]').forEach(function(a){a.setAttribute('href',a.getAttribute('href').split('?')[0]+'?lang='+l);});
+    try{localStorage.setItem('sonta-lang',l);}catch(e){}
+    if(updateUrl&&window.history&&history.replaceState){history.replaceState(null,'',location.pathname+'?lang='+l);}
+  }
+  var q=new URLSearchParams(location.search).get('lang');
+  var saved=null; try{saved=localStorage.getItem('sonta-lang');}catch(e){}
+  apply(q==='zh'||q==='en'?q:(saved==='zh'||saved==='en'?saved:'en'),false);
+  document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.set,true);});});
+})();
+</script></body></html>
